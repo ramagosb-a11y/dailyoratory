@@ -6,6 +6,7 @@ import { getSaintOfTheDayGoogleSheetTag } from "@/lib/saintOfTheDay";
 
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
+export const maxDuration = 300;
 
 const CHICAGO_TIME_ZONE = "America/Chicago";
 
@@ -14,14 +15,21 @@ export async function GET(request: Request) {
     return NextResponse.json({ ok: false, message: "Unauthorized." }, { status: 401 });
   }
 
-  revalidateTag(getMassReadingsGoogleSheetTag(), "max");
-  revalidateTag(getSaintOfTheDayGoogleSheetTag(), "max");
+  revalidateTag(getMassReadingsGoogleSheetTag(), { expire: 0 });
+  revalidateTag(getSaintOfTheDayGoogleSheetTag(), { expire: 0 });
 
   for (const path of DAILY_REFRESH_PATHS) {
     revalidatePath(path);
   }
 
-  const calendarSync = await syncScheduledMassReadingsCalendar();
+  let calendarSync;
+  try {
+    calendarSync = await syncScheduledMassReadingsCalendar();
+  } catch {
+    // Avoid logging Google response bodies, tokens, or reflection text.
+    console.error("[mass-readings-calendar-sync] Calendar synchronization failed.");
+    return NextResponse.json({ ok: false, revalidated: true, message: "Calendar synchronization failed. Check sheet access, Google credentials and calendar permissions." }, { status: 502 });
+  }
 
   return NextResponse.json({
     ok: true,

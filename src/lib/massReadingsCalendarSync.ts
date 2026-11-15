@@ -18,6 +18,7 @@ type GoogleCalendarSyncResult =
       eligibleCount: number;
       createdCount: number;
       updatedCount: number;
+      unchangedCount: number;
       deletedCount: number;
       syncedAt: string;
     }
@@ -47,19 +48,20 @@ export async function syncScheduledMassReadingsCalendar(): Promise<GoogleCalenda
   const calendarId = getMassReadingsGoogleCalendarId();
 
   if (!credentials) {
-    logMissingCalendarSyncCredentials();
-    return {
-      ok: true,
-      skipped: true,
-      reason: "Google Calendar service account credentials are not configured.",
-      calendarId,
-    };
+    throw new Error("Google Calendar service account credentials are not configured.");
   }
 
-  const source = await getMassReadingsReflectionsSource();
+  // Calendar reconciliation must never use the public site's graceful fallback.
+  const source = await getMassReadingsReflectionsSource({ cacheMode: "fresh", requireRemote: true });
+  if (source.sourceMode !== "google-sheet") {
+    throw new Error("Calendar sync requires a successful Google Sheet read.");
+  }
   const eligibleReflections = source.reflections
     .filter((reflection) => reflection.status === "published" || reflection.status === "scheduled")
     .sort((a, b) => a.reflectionDate.localeCompare(b.reflectionDate) || a.title.localeCompare(b.title));
+  if (!eligibleReflections.length) {
+    throw new Error("Calendar sync refused an empty eligible reflection set.");
+  }
 
   const accessToken = await getGoogleAccessToken(credentials.clientEmail, credentials.privateKey);
   const managedEvents = await listManagedEvents(calendarId, accessToken);
@@ -72,37 +74,41 @@ export async function syncScheduledMassReadingsCalendar(): Promise<GoogleCalenda
 
   let createdCount = 0;
   let updatedCount = 0;
+  let unchangedCount = 0;
+  let deletedCount = 0;
 
   for (const reflection of eligibleReflections) {
     const eventId = buildManagedEventId(reflection.slug);
     const existingManagedEvent = managedEventsBySlug.get(reflection.slug);
 
+    const targetEvent = managedEvents.find((event) => event.id === eventId);
+    const payloadHash = getPayloadHash(reflection, eventId);
+    if (targetEvent?.extendedProperties?.private?.payloadHash === payloadHash) {
+      unchangedCount += 1;
+    } else if (targetEvent) {
+      await updateCalendarEvent(calendarId, accessToken, eventId, reflection);
+      updatedCount += 1;
+    } else {
+      try {
+        await createCalendarEvent(calendarId, accessToken, eventId, reflection);
+        createdCount += 1;
+      } catch (error) {
+        if (!isDuplicateGoogleCalendarEventError(error)) {
+          throw error;
+        }
+
+        await updateCalendarEvent(calendarId, accessToken, eventId, reflection);
+        updatedCount += 1;
+      }
+    }
+    // Preserve the old event until its replacement is successfully available.
     if (existingManagedEvent && existingManagedEvent.id !== eventId) {
       await deleteCalendarEvent(calendarId, accessToken, existingManagedEvent.id);
-    }
-
-    const existsByTargetId = managedEvents.some((event) => event.id === eventId);
-    if (existsByTargetId) {
-      await updateCalendarEvent(calendarId, accessToken, eventId, reflection);
-      updatedCount += 1;
-      continue;
-    }
-
-    try {
-      await createCalendarEvent(calendarId, accessToken, eventId, reflection);
-      createdCount += 1;
-    } catch (error) {
-      if (!isDuplicateGoogleCalendarEventError(error)) {
-        throw error;
-      }
-
-      await updateCalendarEvent(calendarId, accessToken, eventId, reflection);
-      updatedCount += 1;
+      deletedCount += 1;
     }
   }
 
   const eligibleSlugs = new Set(eligibleReflections.map((reflection) => reflection.slug));
-  let deletedCount = 0;
 
   for (const event of managedEvents) {
     const slug = getManagedSlugFromEvent(event);
@@ -119,6 +125,7 @@ export async function syncScheduledMassReadingsCalendar(): Promise<GoogleCalenda
     eligibleCount: eligibleReflections.length,
     createdCount,
     updatedCount,
+    unchangedCount,
     deletedCount,
     syncedAt: new Date().toISOString(),
   };
@@ -128,19 +135,21 @@ async function listManagedEvents(calendarId: string, accessToken: string) {
   const timeMin = new Date(getChicagoDateOneYearBack(getCurrentChicagoIsoDate())).toISOString();
   const timeMax = new Date(getChicagoDateOneYearOut(getCurrentChicagoIsoDate())).toISOString();
 
-  const response = await calendarRequest<{
-    items?: ManagedCalendarEvent[];
-  }>(
-    `${GOOGLE_CALENDAR_API_BASE}/calendars/${encodeURIComponent(calendarId)}/events?singleEvents=true&timeMin=${encodeURIComponent(
-      timeMin,
-    )}&timeMax=${encodeURIComponent(timeMax)}&maxResults=2500`,
-    accessToken,
-    {
+  const events: ManagedCalendarEvent[] = [];
+  let pageToken: string | undefined;
+  do {
+    const params = new URLSearchParams({ singleEvents: "true", timeMin, timeMax, maxResults: "2500" });
+    if (pageToken) params.set("pageToken", pageToken);
+    const response = await calendarRequest<{
+      items?: ManagedCalendarEvent[];
+      nextPageToken?: string;
+    }>(`${GOOGLE_CALENDAR_API_BASE}/calendars/${encodeURIComponent(calendarId)}/events?${params}`, accessToken, {
       method: "GET",
-    },
-  );
-
-  return (response.items ?? []).filter((event) => isManagedMassReadingsEvent(event));
+    });
+    events.push(...(response.items ?? []).filter((event) => isManagedMassReadingsEvent(event)));
+    pageToken = response.nextPageToken;
+  } while (pageToken);
+  return events;
 }
 
 async function createCalendarEvent(
@@ -216,9 +225,19 @@ function buildCalendarEventPayload(reflection: MassReadingsReflection, eventId: 
         source: MANAGED_SOURCE,
         reflectionSlug: reflection.slug,
         canonicalPath: reflection.canonicalPath,
+        payloadHash: getPayloadHash(reflection, eventId),
       },
     },
   };
+}
+
+function getPayloadHash(reflection: MassReadingsReflection, eventId: string) {
+  // Hash only the fields this integration publishes, independent of object key order.
+  return createHash("sha256").update(JSON.stringify([
+    eventId, reflection.liturgicalDay, buildEventDescription(reflection),
+    getReflectionUrl(reflection), reflection.reflectionDate,
+    getNextIsoDate(reflection.reflectionDate), reflection.canonicalPath,
+  ])).digest("hex");
 }
 
 function buildEventDescription(reflection: MassReadingsReflection) {
@@ -366,14 +385,6 @@ function getGoogleServiceAccountCredentials() {
     clientEmail,
     privateKey,
   };
-}
-
-function logMissingCalendarSyncCredentials() {
-  if (process.env.NODE_ENV === "production") return;
-
-  console.info(
-    "[mass-readings-calendar-sync] Skipping Google Calendar sync because GOOGLE_SERVICE_ACCOUNT_CLIENT_EMAIL or GOOGLE_SERVICE_ACCOUNT_PRIVATE_KEY is missing.",
-  );
 }
 
 function getCurrentChicagoIsoDate() {

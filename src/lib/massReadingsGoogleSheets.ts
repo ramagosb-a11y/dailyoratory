@@ -17,7 +17,7 @@ const REVALIDATE_SECONDS = 60 * 60 * 24;
 const OFFICIAL_READINGS_URL = "https://bible.usccb.org/daily-bible-reading";
 
 type SheetRow = Record<string, string>;
-export type MassReadingsSourceOptions = { cacheMode?: "daily" | "static" };
+export type MassReadingsSourceOptions = { cacheMode?: "daily" | "static" | "fresh"; requireRemote?: boolean };
 
 export async function getMassReadingsReflectionsSource(options: MassReadingsSourceOptions = {}) {
   const remoteSheetId = getMassReadingsSheetId();
@@ -34,6 +34,10 @@ export async function getMassReadingsReflectionsSource(options: MassReadingsSour
     fetchReflectionRows(remoteSheetId, options),
     fetchMediaRows(remoteSheetId, options),
   ]);
+
+  if (options.requireRemote && remoteReflections.length === 0) {
+    throw new Error("Reflection sync requires a non-empty, valid Google Sheet response.");
+  }
 
   return {
     reflections: mergeReflections(remoteReflections, massReadingsReflections),
@@ -58,8 +62,27 @@ export function getMassReadingsGoogleSheetTag() {
 async function fetchReflectionRows(sheetId: string, options: MassReadingsSourceOptions) {
   try {
     const rows = await fetchGoogleSheetRows(sheetId, REFLECTIONS_SHEET, options);
-    return rows.map((row, index) => mapRowToReflection(row, index)).filter(Boolean) as MassReadingsReflection[];
-  } catch {
+    const mapped = rows.map((row, index) => mapRowToReflection(row, index));
+    if (options.requireRemote) {
+      const slugs = new Set<string>();
+      mapped.forEach((reflection, index) => {
+        const status = pick(rows[index], ["Status"]).toLowerCase();
+        if (status && !["scheduled", "published", "approved", "draft", "archived"].includes(status)) {
+          throw new Error("Reflection sheet contains an invalid status.");
+        }
+        const eligible = ["scheduled", "published", "approved"].includes(status);
+        if (eligible && (!reflection || !/^\d{4}-\d{2}-\d{2}$/.test(reflection.reflectionDate))) {
+          throw new Error("Reflection sheet contains an invalid eligible row.");
+        }
+        if (reflection) {
+          if (slugs.has(reflection.slug)) throw new Error("Reflection sheet contains duplicate eligible slugs.");
+          slugs.add(reflection.slug);
+        }
+      });
+    }
+    return mapped.filter(Boolean) as MassReadingsReflection[];
+  } catch (error) {
+    if (options.requireRemote) throw error;
     return [];
   }
 }
@@ -84,12 +107,17 @@ async function fetchGoogleSheetRows(
 
   const response = await fetch(
     url,
-    options.cacheMode === "static"
+    options.cacheMode === "fresh"
+      ? { cache: "no-store", signal: AbortSignal.timeout(20_000) }
+      : options.cacheMode === "static"
       ? { cache: "force-cache" }
       : { next: { revalidate: REVALIDATE_SECONDS, tags: [CACHE_TAG] } },
   );
 
-  if (!response.ok) return [];
+  if (!response.ok) {
+    if (options.requireRemote) throw new Error(`Reflection sheet request failed (${response.status}).`);
+    return [];
+  }
 
   const body = await response.text();
   const match = body.match(/setResponse\(([\s\S]+)\);/);
@@ -103,6 +131,11 @@ async function fetchGoogleSheetRows(
   const rows = parsed.table?.rows ?? [];
   const headers = cols.map((col) => String(col.label ?? "").trim());
   if (!headers.length) return [];
+
+  if (options.requireRemote && sheetName === REFLECTIONS_SHEET &&
+      !["Title", "Slug", "Reflection Date", "Status"].every((header) => headers.includes(header))) {
+    throw new Error("Reflection sheet is missing required sync columns.");
+  }
 
   return rows
     .map((row) => {
