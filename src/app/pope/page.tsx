@@ -74,11 +74,12 @@ export default function PopePage() {
         {chapters.map((chapter, index) => <a key={chapter.id} href={"#" + chapter.id}><span aria-hidden="true">0{index + 1}</span>{chapter.label}</a>)}
       </nav>
       <CurrentPopeCard />
+      <div className="mt-10"><PopesMonthlyIntentions /></div>
       <Chapter index={0}><WhatIsPope /><WhyPeterMatters /><PopeRoles /><PopeForExplorers /></Chapter>
       <Chapter index={1}><PapalInfallibilityExplainer /><LevelsOfPapalTeaching /><PopeBishopsCouncils /><PopeAndMagisterium /><PopeFAQ /></Chapter>
       <Chapter index={2}><PapalDocumentsLibrary /><FeaturedPapalDocuments /><ReadPapalDocumentsPrayerfully /><PapalDocumentsByTheme /></Chapter>
       <Chapter index={3}><PapalTimeline /><HowPopeIsChosen /><PopeDailyLife /></Chapter>
-      <Chapter index={4}><PrayerForHolyFather /><PopesMonthlyIntentions /><PopeOfficialSources /><RelatedPopeTools /></Chapter>
+      <Chapter index={4}><PrayerForHolyFather /><PopeOfficialSources /><RelatedPopeTools /></Chapter>
       <div className={styles.closing}><PopeCopyrightNote /></div>
       <p id="pope-photo-credit" className={styles.credits}>Photography: <a href="https://commons.wikimedia.org/wiki/File:St._Peter%27s_Basilica_in_Vatican_City.jpg">Saint Peter’s Basilica</a> by Didier Moïse, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Resized and converted to WebP; cropped for display.</p>
     </main>

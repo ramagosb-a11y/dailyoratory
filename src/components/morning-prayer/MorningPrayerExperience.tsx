@@ -382,6 +382,21 @@ export function MorningPrayerExperience() {
               <h1 ref={headingRef} tabIndex={-1} className="mt-7 font-serif text-4xl font-semibold leading-[1.03] text-[#0D2038] outline-none sm:text-5xl xl:text-6xl">{prayer.title}</h1>
               <div className="my-7 flex items-center gap-3" aria-hidden="true"><span className="h-px flex-1 bg-[#D8CDB9]" /><span className="text-[#BD8A2F]">✦</span><span className="h-px flex-1 bg-[#D8CDB9]" /></div>
               <p className="whitespace-pre-line font-serif text-[1.35rem] leading-[1.75] text-[#172033] sm:text-[1.55rem] sm:leading-[1.8] xl:text-[1.65rem]">{prayer.text}</p>
+              {prayer.id === "holy-father-and-priests" ? (
+                <div className="mt-8 border-t border-[#D8CDB9] pt-6">
+                  <Link
+                    href="/pope#monthly-intentions"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    prefetch={false}
+                    className="focus-ring inline-flex min-h-12 w-full items-center justify-center gap-3 rounded-full border border-[#BD8A2F] px-6 py-3 text-center text-sm font-semibold text-[#0D2038] transition-colors hover:bg-[#F3EAD8] sm:w-auto"
+                  >
+                    View the Pope&apos;s Intentions <Arrow />
+                    <span className="sr-only"> (opens in a new tab)</span>
+                  </Link>
+                  <p className="mt-3 text-sm leading-6 text-[#5B5145]">Opens in a new tab so you can keep your place in Morning Prayer.</p>
+                </div>
+              ) : null}
               {prayer.id === "offering-of-indulgences" ? <PersonalPrayerList kind="deceased" /> : null}
               {prayer.id === "special-intentions" ? <PersonalPrayerList kind="intentions" /> : null}
             </div>

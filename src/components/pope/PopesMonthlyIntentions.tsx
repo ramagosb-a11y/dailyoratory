@@ -6,7 +6,7 @@ export function PopesMonthlyIntentions() {
   const resource = getMonthlyIntentionsResource();
 
   return (
-    <section>
+    <section id="monthly-intentions" aria-label="The Pope's Prayer Intentions" className="scroll-mt-28">
       <SectionHeader eyebrow="Monthly intentions" title="The Pope's Prayer Intentions" />
       <div className="card-parchment mt-7 p-6">
         <p className="text-sm leading-7 text-muted">
