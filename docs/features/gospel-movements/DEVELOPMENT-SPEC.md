@@ -33,3 +33,13 @@ Revision 4 amendment, 2026-10-30: owner requested “Remove the gospel playlist�
 
 ## Revision 5 — Music menu discovery, 2026-10-31
 Owner requested “Add a menu item for the music page”. Add Music linking internally to /music under Learn, immediately after Media, in the shared navigation config used by desktop and mobile. Preserve existing top-level sections, page design, playlist data and external link behavior. No new route, tracking, content or dependencies. Verify both menu variants and destination, focused lint, typecheck/build and URL checks. Local implementation only; no automatic commit/push/deploy.
+
+## Revision 6 — YouTube playlists, 2026-11-27
+
+The owner approved local implementation with “PLEASE IMPLEMENT THIS PLAN” and supplied 13 playlist URLs and their display order. Add all 13 as text cards above Suno on `/music`. Use direct YouTube links in new tabs with descriptive accessible names, and move the Browse Playlists jump to `#youtube-playlists`. Rename the lower heading to Suno Playlists and retain its `#playlists` anchor, cards, and destinations.
+
+Use the existing static route and responsive grid. Acceptance covers the exact supplied titles, URLs, and order, mobile and desktop layout, keyboard navigation, both anchors, signed-out YouTube behavior, lint, typecheck, build, and URL validation. The approved handoff is a local review.
+
+Revision 6 amendment, 2026-11-27. The owner requested “Add a view youtube channel button.” Add **View YouTube Channel** between the Suno and Browse Playlists controls in the music hero. Reuse the secondary button style and open the verified [Gospel Movements YouTube channel](https://www.youtube.com/@gospelmovements33) in a new tab. Verify the destination, keyboard focus, and responsive action layout.
+
+The owner also requested a photo on each YouTube playlist card. Display 13 distinct local WebP covers in a 16:9 frame above the title. Match nine playlists to existing genre artwork. Use new ImageGen covers for 90s Pop-R&B Gospel, Heavy Metal, Sacred Renaissance, and Electronic. Keep each card as one link with a decorative image so it retains the same accessible name.

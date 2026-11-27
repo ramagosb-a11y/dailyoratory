@@ -1,6 +1,12 @@
 import Image from "next/image";
 import Link from "next/link";
-import { gospelMovementsDescription, gospelMovementsPlaylists, gospelMovementsProfile } from "@/data/gospelMovements";
+import {
+  gospelMovementsDescription,
+  gospelMovementsPlaylists,
+  gospelMovementsProfile,
+  gospelMovementsYouTubeChannel,
+  gospelMovementsYouTubePlaylists,
+} from "@/data/gospelMovements";
 import { createPageMetadata } from "@/lib/metadata";
 import styles from "@/components/music/MusicPage.module.css";
 
@@ -28,15 +34,50 @@ export default function MusicPage() {
           <p className={styles.attribution}>@thegospelmovements</p>
           <div className={styles.heroActions}>
             <a href={gospelMovementsProfile} target="_blank" rel="noopener noreferrer" aria-label="View All Songs on Suno (opens in a new tab)" className={styles.primaryButton}>View All Songs on Suno</a>
-            <a href="#playlists" className={styles.secondaryButton}>Browse Playlists</a>
+            <a
+              href={gospelMovementsYouTubeChannel}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="View YouTube Channel (opens in a new tab)"
+              className={styles.secondaryButton}
+            >
+              View YouTube Channel
+            </a>
+            <a href="#youtube-playlists" className={styles.secondaryButton}>Browse Playlists</a>
           </div>
         </div>
+      </section>
+      <section id="youtube-playlists" aria-labelledby="youtube-playlists-title" className={styles.collection}>
+        <div className={styles.collectionHeading}>
+          <h2 id="youtube-playlists-title">YouTube Playlists</h2>
+        </div>
+        <ul className={styles.grid}>
+          {gospelMovementsYouTubePlaylists.map((playlist) => (
+            <li key={playlist.href} className={styles.card}>
+              <a
+                href={playlist.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${playlist.title}: Open on YouTube (opens in a new tab)`}
+                className={styles.cardLink}
+              >
+                <div className={`${styles.artwork} ${styles.youtubeArtwork}`}>
+                  <Image src={playlist.image} alt="" fill unoptimized />
+                </div>
+                <div className={styles.cardBody}>
+                  <h3>{playlist.title}</h3>
+                  <span className={styles.cardButton}>Open on YouTube</span>
+                </div>
+              </a>
+            </li>
+          ))}
+        </ul>
       </section>
       <section id="playlists" aria-labelledby="playlists-title" className={styles.collection}>
         <div className={styles.collectionHeading}>
           <div>
           <p className={styles.eyebrow}>Many sounds. One inspiration.</p>
-          <h2 id="playlists-title">Explore Playlists</h2>
+          <h2 id="playlists-title">Suno Playlists</h2>
           <p>Choose a collection and listen on Suno.</p>
           </div>
           <p className={styles.count}>{gospelMovementsPlaylists.length} playlists</p>

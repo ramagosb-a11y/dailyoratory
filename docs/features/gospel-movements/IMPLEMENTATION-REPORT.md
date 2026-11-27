@@ -53,3 +53,19 @@ Added Music linking to /music immediately after Media under Learn in the shared 
 Focused ESLint, production build including rendering audit, URL validation and diff whitespace checks passed. Browser checks at 390px and 1440px confirmed Music appears under Learn; selecting it on mobile navigates to /music and closes the drawer. Desktop correctly marks Music as the current page. Review performed by the implementing agent; no independent review claimed for this configuration-only change.
 
 Local review: http://127.0.0.1:3000/music. No commit, push or deployment performed.
+
+## Revision 6 local verification — 2026-11-27
+
+Added the approved 13 YouTube playlist cards above Suno. The Browse Playlists action now jumps to YouTube. The existing Suno fragment and all ten Suno records were verified.
+
+- Edge verified one, two, and three grid columns at 390px, 800px, and 1440px respectively. The rendered card titles, links, order, accessible names, new-tab behavior, keyboard focus indicator, and both fragments passed. The page had no horizontal overflow, browser errors, or requests to YouTube before navigation.
+- A fresh signed-out Edge session opened all 13 YouTube pages. Six showed video entries, and the other seven displayed “No videos in this playlist yet.”
+- Focused ESLint, typecheck, production build and its guards, URL validation, SEO preflight, and diff whitespace checks passed. Full ESLint reported six existing errors in the untracked `output/check-morning-pope-intentions.cjs` and `output/smoke-pope-intentions-production.cjs` scripts.
+
+The implementing agent reviewed the diff. Local review is available at http://127.0.0.1:3038/music. Production release is pending.
+
+### Revision 6 amendment
+
+Added the **View YouTube Channel** link to the music hero and 16:9 artwork to all 13 YouTube playlist cards. The four new ImageGen photos were resized to 960 × 540 and encoded as WebP. The optimized files total 362,558 bytes, down from 8,986,686 bytes for the four PNG sources, a 96.0% reduction. The nine existing WebP covers were reused as stored. The [review notes](REVIEWS.md#revision-6-amendment-artwork) record the photo prompts and asset provenance.
+
+Edge loaded all 13 local covers at 390px, 800px, and 1440px. Verified the desktop crops visually, keyboard focus on the new button, and the Gospel Movements channel opening in a new tab. Focused lint, typecheck, production build and its guards, URL validation, and diff whitespace checks passed. The local preview was refreshed at http://127.0.0.1:3038/music.
