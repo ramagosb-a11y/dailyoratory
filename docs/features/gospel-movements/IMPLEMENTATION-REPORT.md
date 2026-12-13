@@ -75,3 +75,5 @@ Edge loaded all 13 local covers at 390px, 800px, and 1440px. Verified the deskto
 Added the Albums section immediately below YouTube Playlists. The owner’s [share URL](https://suno.com/s/BJTyG6FBlr5ClI9B) resolved to Come, Lord Jesus: Advent 2026. Its locally served square WebP cover is 81,952 bytes, down 17,070 bytes from the source JPEG.
 
 Edge verified the section order, full square cover, outbound link, keyboard focus, and existing playlist counts at 390px and 1440px. Focused lint, URL validation, and the production build with TypeScript and rendering checks passed. Local review is available at http://127.0.0.1:3041/music#albums.
+
+Added [Return to Me: Lent 2027](https://suno.com/album/5f86bd1f-4129-497b-a434-341ba052eb1b) after the Advent album. The original square cover was optimized from 75,781 bytes to a 50,490-byte WebP. Edge verified both albums at 390px and 1440px, including the Lent cover and Suno URL. Focused lint, URL validation, and the production build with TypeScript and rendering checks passed. Local review is available at http://127.0.0.1:3042/music#albums.

@@ -9,6 +9,11 @@ export const gospelMovementsAlbums = [
     href: "https://suno.com/s/BJTyG6FBlr5ClI9B",
     image: "/images/music/album-advent-2026.webp",
   },
+  {
+    title: "Return to Me: Lent 2027",
+    href: "https://suno.com/album/5f86bd1f-4129-497b-a434-341ba052eb1b",
+    image: "/images/music/album-lent-2027.webp",
+  },
 ] as const;
 
 export const gospelMovementsYouTubePlaylists = [

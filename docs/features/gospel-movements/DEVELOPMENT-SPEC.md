@@ -47,3 +47,5 @@ The owner also requested a photo on each YouTube playlist card. Display 13 disti
 ## Revision 7 — Suno album
 
 The owner requested an album section underneath YouTube and supplied the [Suno album share link](https://suno.com/s/BJTyG6FBlr5ClI9B). Place Albums between YouTube Playlists and Suno Playlists on `/music`. Display Suno’s album title and square cover with a Listen on Suno link to the supplied share URL. Use the existing responsive card layout and a locally optimized cover. Verify section order, card rendering, and link behavior before local handoff.
+
+The owner requested adding [Return to Me: Lent 2027](https://suno.com/album/5f86bd1f-4129-497b-a434-341ba052eb1b). Add it after the Advent album in the existing Albums grid with the verified Suno title, supplied URL, and locally optimized square album cover.
