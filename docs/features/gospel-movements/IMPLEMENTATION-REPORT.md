@@ -69,3 +69,9 @@ The implementing agent reviewed the diff. Local review is available at http://12
 Added the **View YouTube Channel** link to the music hero and 16:9 artwork to all 13 YouTube playlist cards. The four new ImageGen photos were resized to 960 × 540 and encoded as WebP. The optimized files total 362,558 bytes, down from 8,986,686 bytes for the four PNG sources, a 96.0% reduction. The nine existing WebP covers were reused as stored. The [review notes](REVIEWS.md#revision-6-amendment-artwork) record the photo prompts and asset provenance.
 
 Edge loaded all 13 local covers at 390px, 800px, and 1440px. Verified the desktop crops visually, keyboard focus on the new button, and the Gospel Movements channel opening in a new tab. Focused lint, typecheck, production build and its guards, URL validation, and diff whitespace checks passed. The local preview was refreshed at http://127.0.0.1:3038/music.
+
+## Revision 7 — Suno album
+
+Added the Albums section immediately below YouTube Playlists. The owner’s [share URL](https://suno.com/s/BJTyG6FBlr5ClI9B) resolved to Come, Lord Jesus: Advent 2026. Its locally served square WebP cover is 81,952 bytes, down 17,070 bytes from the source JPEG.
+
+Edge verified the section order, full square cover, outbound link, keyboard focus, and existing playlist counts at 390px and 1440px. Focused lint, URL validation, and the production build with TypeScript and rendering checks passed. Local review is available at http://127.0.0.1:3041/music#albums.

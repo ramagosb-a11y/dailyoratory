@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import {
+  gospelMovementsAlbums,
   gospelMovementsDescription,
   gospelMovementsPlaylists,
   gospelMovementsProfile,
@@ -67,6 +68,39 @@ export default function MusicPage() {
                 <div className={styles.cardBody}>
                   <h3>{playlist.title}</h3>
                   <span className={styles.cardButton}>Open on YouTube</span>
+                </div>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+      <section id="albums" aria-labelledby="albums-title" className={styles.collection}>
+        <div className={styles.collectionHeading}>
+          <h2 id="albums-title">Albums</h2>
+        </div>
+        <ul className={styles.grid}>
+          {gospelMovementsAlbums.map((album) => (
+            <li key={album.href} className={styles.card}>
+              <a
+                href={album.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${album.title}: Listen on Suno (opens in a new tab)`}
+                className={styles.cardLink}
+              >
+                <div className={styles.artwork}>
+                  <Image
+                    src={album.image}
+                    alt=""
+                    width={960}
+                    height={960}
+                    unoptimized
+                    className={styles.cover}
+                  />
+                </div>
+                <div className={styles.cardBody}>
+                  <h3>{album.title}</h3>
+                  <span className={styles.cardButton}>Listen on Suno</span>
                 </div>
               </a>
             </li>

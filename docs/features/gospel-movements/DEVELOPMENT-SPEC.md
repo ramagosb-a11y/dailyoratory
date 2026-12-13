@@ -43,3 +43,7 @@ Use the existing static route and responsive grid. Acceptance covers the exact s
 Revision 6 amendment, 2026-11-27. The owner requested “Add a view youtube channel button.” Add **View YouTube Channel** between the Suno and Browse Playlists controls in the music hero. Reuse the secondary button style and open the verified [Gospel Movements YouTube channel](https://www.youtube.com/@gospelmovements33) in a new tab. Verify the destination, keyboard focus, and responsive action layout.
 
 The owner also requested a photo on each YouTube playlist card. Display 13 distinct local WebP covers in a 16:9 frame above the title. Match nine playlists to existing genre artwork. Use new ImageGen covers for 90s Pop-R&B Gospel, Heavy Metal, Sacred Renaissance, and Electronic. Keep each card as one link with a decorative image so it retains the same accessible name.
+
+## Revision 7 — Suno album
+
+The owner requested an album section underneath YouTube and supplied the [Suno album share link](https://suno.com/s/BJTyG6FBlr5ClI9B). Place Albums between YouTube Playlists and Suno Playlists on `/music`. Display Suno’s album title and square cover with a Listen on Suno link to the supplied share URL. Use the existing responsive card layout and a locally optimized cover. Verify section order, card rendering, and link behavior before local handoff.

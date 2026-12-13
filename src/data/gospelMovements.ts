@@ -3,6 +3,14 @@ export const gospelMovementsYouTubeChannel = "https://www.youtube.com/@gospelmov
 export const gospelMovementsDescription =
   "Liturgy- and Scripture-inspired songs across a variety of musical genres.";
 
+export const gospelMovementsAlbums = [
+  {
+    title: "Come, Lord Jesus: Advent 2026",
+    href: "https://suno.com/s/BJTyG6FBlr5ClI9B",
+    image: "/images/music/album-advent-2026.webp",
+  },
+] as const;
+
 export const gospelMovementsYouTubePlaylists = [
   { title: "Louisiana Swamp Pop Gospel", href: "https://www.youtube.com/playlist?list=PLKSG1piQrTHQ", image: "/images/music/playlist-06.webp" },
   { title: "90s Pop-R&B Gospel", href: "https://www.youtube.com/playlist?list=PLcNgj1LVCiOg", image: "/images/music/youtube-90s-pop-rnb.webp" },
