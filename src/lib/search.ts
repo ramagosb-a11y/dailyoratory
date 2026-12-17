@@ -1,9 +1,10 @@
 import { cache } from "react";
 import type { DailyOratoryContentRecord } from "@/lib/content";
-import { getContentSeason, getLibraryContentRecords } from "@/lib/content";
+import { getContentHref, getContentSeason, getLibraryContentRecords } from "@/lib/content";
 import { catholicGlossary } from "@/data/catholicGlossary";
 import { staticSearchIndex, popularSearches, searchCategories } from "@/data/searchIndex";
 import { contentResources, confessionGuides, divineMercyGuides, prayers, rosaryGuides } from "@/data/contentRecords";
+import { getPublishedLocalFaithGroups } from "@/lib/community";
 import { getApprovedDevotions } from "@/lib/devotions";
 import { getApprovedMediaItems } from "@/lib/media";
 import { getPublishedMassReadingsReflectionsData } from "@/lib/massReadingsReflections";
@@ -523,6 +524,27 @@ export function getStaticSearchItems() {
   return sanitizeSearchItems(staticSearchIndex.filter((item) => item.status === "approved"));
 }
 
+function getLocalFaithGroupSearchItems(): SearchItem[] {
+  return getPublishedLocalFaithGroups()
+    .filter((group) => (group.visibility ?? "public") === "public")
+    .map((group) => ({
+      id: `search-content-${group.id}`,
+      title: group.title,
+      slug: group.slug,
+      href: getContentHref(group),
+      description: group.description,
+      content: [group.city, group.region, group.country, group.meetingCadence, group.venue].filter(Boolean).join(" "),
+      category: "Community",
+      type: "page",
+      tags: group.tags,
+      audience: [],
+      section: "Community",
+      priority: 52,
+      status: "approved",
+      updatedAt: group.updatedAt,
+    }));
+}
+
 export async function getReflectionSearchItems(): Promise<SearchItem[]> {
   const reflections = await getPublishedMassReadingsReflectionsData();
 
@@ -701,6 +723,7 @@ export const getAllSearchItems = cache(async (): Promise<SearchItem[]> => {
 
   const combined = [
     ...getStaticSearchItems(),
+    ...getLocalFaithGroupSearchItems(),
     ...getPrayerSearchItems(),
     ...getGlossarySearchItems(),
     ...reflections,

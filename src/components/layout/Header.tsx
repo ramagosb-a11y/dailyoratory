@@ -241,12 +241,11 @@ export function Header() {
           <nav
             ref={desktopNavRef}
             aria-label="Primary navigation"
-            className="hidden items-center gap-1 lg:flex"
+            className="relative hidden items-center gap-1 lg:flex"
           >
-            {desktopMegaMenu.map((section, index) => {
+            {desktopMegaMenu.map((section) => {
               const isOpen = desktopOpen === section.id;
               const isCurrent = section.id === activeSectionId;
-              const menuPosition = index < 2 ? "left-0" : "right-0";
               const groupColumns = section.groups.length === 1
                 ? "md:grid-cols-1"
                 : section.groups.length === 2
@@ -254,7 +253,7 @@ export function Header() {
                   : "md:grid-cols-3";
 
               return (
-                <div key={section.id} className="relative">
+                <div key={section.id}>
                   <button
                     ref={(element) => { desktopButtonRefs.current[section.id] = element; }}
                     id={`desktop-menu-button-${section.id}`}
@@ -281,7 +280,7 @@ export function Header() {
                     <div
                       id={`desktop-menu-${section.id}`}
                       aria-labelledby={`desktop-menu-button-${section.id}`}
-                      className={`absolute top-full mt-2 w-[min(820px,calc(100vw-4rem))] rounded-lg border border-stone bg-ivory p-5 shadow-xl ${menuPosition}`}
+                      className="absolute right-0 top-full mt-2 w-[min(820px,calc(100vw-4rem))] rounded-lg border border-stone bg-ivory p-5 shadow-xl"
                     >
                       <p className="mb-4 max-w-2xl text-sm leading-6 text-muted">{section.description}</p>
                       <div className={`grid gap-4 ${groupColumns}`}>

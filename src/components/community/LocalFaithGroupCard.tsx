@@ -21,6 +21,18 @@ export function LocalFaithGroupCard({ group }: { group: LocalFaithGroupRecord })
           <dt className="text-xs font-bold uppercase text-burgundy">Meeting rhythm</dt>
           <dd className="mt-1 text-muted">{group.meetingCadence}</dd>
         </div>
+        {group.venue ? (
+          <div>
+            <dt className="text-xs font-bold uppercase text-burgundy">Venue</dt>
+            <dd className="mt-1 text-muted">{group.venue}</dd>
+          </div>
+        ) : null}
+        {group.contactName ? (
+          <div>
+            <dt className="text-xs font-bold uppercase text-burgundy">Contact</dt>
+            <dd className="mt-1 text-muted">{group.contactName}</dd>
+          </div>
+        ) : null}
       </dl>
       <div className="mt-5 flex flex-wrap gap-2">
         {group.focusAreas.map((area) => (
@@ -32,6 +44,11 @@ export function LocalFaithGroupCard({ group }: { group: LocalFaithGroupRecord })
       {group.contactEmail ? (
         <a href={`mailto:${group.contactEmail}`} className="btn btn-secondary focus-ring mt-5 w-full">
           Contact group
+        </a>
+      ) : null}
+      {group.websiteUrl ? (
+        <a href={group.websiteUrl} className="btn btn-secondary focus-ring mt-3 w-full">
+          Visit group website
         </a>
       ) : null}
     </article>

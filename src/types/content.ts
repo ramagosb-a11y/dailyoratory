@@ -260,8 +260,11 @@ export type LocalFaithGroupRecord = BaseContentRecord & {
   region: string;
   country: string;
   meetingCadence: string;
-  meetingLocationType: "parish" | "home" | "online" | "hybrid";
+  meetingLocationType: "parish" | "home" | "online" | "hybrid" | "in-person";
+  venue?: string;
+  contactName?: string;
   contactEmail?: string;
+  websiteUrl?: string;
   focusAreas: string[];
   acceptingNewMembers: boolean;
 };

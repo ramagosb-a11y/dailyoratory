@@ -46,6 +46,10 @@ const navigationSections: NavigationSection[] = [
           { label: "The Way of the Cross", href: "/way-of-cross" },
         ],
       },
+      {
+        title: "Pray Together",
+        children: [{ label: "Local Faith Groups", href: "/community/local-faith-groups" }],
+      },
     ],
   },
   {
