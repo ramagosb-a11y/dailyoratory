@@ -1,12 +1,14 @@
 import { bibleBookAnchorId, bibleBookInvitations, bibleBookOrientationByTitle, bibleCollectionForBook, bibleCollectionReadingGuides, bibleCollections } from "@/data/biblePage";
 import { BibleCardGrid, BibleSection } from "@/components/bible/BibleUi";
+import { BibleReadingChecklist } from "@/components/bible/BibleReadingChecklist";
+import bibleReadingGuides from "@/data/bibleReadingGuides.json";
 
 export function BibleBookInvitations() {
   return (
     <BibleSection
       eyebrow="Choose a doorway · all 73 books"
       title="The Catholic Bible, Book by Book"
-      summary="Every book has its own setting and style. Choose a doorway, start with one chapter, and use a trusted edition's notes when you need context."
+      summary="Choose a book to read Scripture, follow its reading checklist, or open the printable guide."
     >
       <div className="space-y-14">
         {bibleCollections.map((collection) => {
@@ -31,11 +33,13 @@ export function BibleBookInvitations() {
                   const officialIntroductionHref = book.href.replace(/\/\d+$/, "/0");
                   const orientation = bibleBookOrientationByTitle[book.title];
                   const readingGuide = bibleCollectionReadingGuides[collection.id];
+                  const bookId = bibleBookAnchorId(book.title);
+                  const checklist = bibleReadingGuides[bookId as keyof typeof bibleReadingGuides];
 
                   return (
                     <article
                       key={book.title}
-                      id={bibleBookAnchorId(book.title)}
+                      id={bookId}
                       className="group relative scroll-mt-28 overflow-hidden rounded-[1.25rem] border border-stone bg-[linear-gradient(135deg,rgba(255,253,247,0.98),rgba(247,238,220,0.9))] p-6 shadow-[0_10px_24px_rgba(83,61,29,0.08)] transition duration-200 hover:-translate-y-1 hover:border-gold/70 hover:shadow-[0_18px_38px_rgba(83,61,29,0.14)] sm:p-7"
                     >
                       <span aria-hidden="true" className="font-display absolute right-5 top-3 text-5xl leading-none text-gold/20">
@@ -59,6 +63,15 @@ export function BibleBookInvitations() {
                         {book.linkLabel}
                         <span className="sr-only"> (opens USCCB Bible in a new tab)</span>
                       </a>
+
+                      <BibleReadingChecklist
+                        bookId={bookId}
+                        bookTitle={book.title}
+                        rangeLabel={checklist.rangeLabel}
+                        sessions={checklist.sessions}
+                        editionNote={checklist.editionNote}
+                        pdfHref={`/bible-guides/${bookId}.pdf`}
+                      />
 
                       <details className="mt-6 rounded-xl border border-stone/80 bg-ivory/70 p-2 shadow-[0_5px_14px_rgba(83,61,29,0.05)] [&[open]_.book-guide-closed]:hidden [&:not([open])_.book-guide-open]:hidden">
                         <summary

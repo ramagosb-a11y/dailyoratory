@@ -1,0 +1,6 @@
+# Bible reading checklist reviews
+
+- **Sources and formation.** The feature reproduces the reading sessions and edition notes from the identified Heavenbound guides. It keeps the original PDFs intact, including prayers, quotations, and their attributions. The complete set still needs independent Catholic editorial review and documented publication rights.
+- **UX and site.** The existing directory and book anchors provide discovery. The reading checklist uses native disclosure and checkbox controls, a saved-progress count, and a book-specific clear action. The original Scripture links continue to open the USCCB Bible. The edition note explains the checklist's Douay-Rheims ranges.
+- **Privacy and rendering.** Reading completion is stored as one browser-local flag per book and range, or in memory if saving fails. Clear only touches the selected book's flags. No new telemetry, API, or third-party client requests are introduced. PDFs are served as static files when requested. The page retains its static route.
+- **Independent implementation review.** A separate code reviewer verified the 73-way book match and identified cross-tab lost updates, a misleading storage-deletion failure state, and an inaccessible collapsed summary count. The implementation uses independent flags, a clear-failure message, and a count referenced by the disclosure control.
