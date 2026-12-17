@@ -14,6 +14,9 @@ export function BooksOfBibleOverview() {
       <p className="max-w-4xl text-sm leading-7 text-muted">
         This map follows the Catholic canon. Books, names, order, and contents can differ among Jewish and Christian traditions and between editions; use the table of contents in your own edition as your guide.
       </p>
+      <p className="mt-2 max-w-4xl text-sm leading-7 text-muted">
+        Select a book to find its reading checklist and printable guide.
+      </p>
       <BibleCardGrid columns="mt-6 md:grid-cols-2 xl:grid-cols-3">
         {bibleCollections.map((collection) => (
           <BibleCard key={collection.id} title={collection.title} description={collection.description} className="bg-ivory/95 p-6">

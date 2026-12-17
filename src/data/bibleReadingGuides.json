@@ -1,0 +1,2381 @@
+{
+  "book-genesis": {
+    "sourceId": "1s5bg2P_ymUD3I_etvZmwxQdMWXxny-eG",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-3",
+        "title": "Creation and the garden"
+      },
+      {
+        "range": "4-5",
+        "title": "Cain and his descendants"
+      },
+      {
+        "range": "6-11",
+        "title": "Flood and Babel"
+      },
+      {
+        "range": "12-17",
+        "title": "Abram receives a promise"
+      },
+      {
+        "range": "18-25",
+        "title": "Sarah and Isaac"
+      },
+      {
+        "range": "26-32",
+        "title": "Jacob away from home"
+      },
+      {
+        "range": "33-36",
+        "title": "Brothers meet again"
+      },
+      {
+        "range": "37-41",
+        "title": "Joseph in Egypt"
+      },
+      {
+        "range": "42-45",
+        "title": "A brother revealed"
+      },
+      {
+        "range": "46-50",
+        "title": "Blessings and burial"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-exodus": {
+    "sourceId": "1hPvO_tZFfbn5sCBln3BCPO19lDOfMvi9",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-4",
+        "title": "A cry and a call"
+      },
+      {
+        "range": "5-11",
+        "title": "Pharaoh resists"
+      },
+      {
+        "range": "12-15",
+        "title": "Passover and the sea"
+      },
+      {
+        "range": "16-18",
+        "title": "Water and bread"
+      },
+      {
+        "range": "19-24",
+        "title": "Covenant at Sinai"
+      },
+      {
+        "range": "25-31",
+        "title": "Plans for a sanctuary"
+      },
+      {
+        "range": "32-34",
+        "title": "The calf and renewed mercy"
+      },
+      {
+        "range": "35-40",
+        "title": "Glory fills the tent"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-leviticus": {
+    "sourceId": "1gswH6FCBxc4cfyVZv0gQwewxAU5fdW8W",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-7",
+        "title": "Gifts at the altar"
+      },
+      {
+        "range": "8-10",
+        "title": "Aaron and his sons"
+      },
+      {
+        "range": "11-15",
+        "title": "Ritual purity"
+      },
+      {
+        "range": "16",
+        "title": "Day of Atonement"
+      },
+      {
+        "range": "17-20",
+        "title": "Holiness among neighbors"
+      },
+      {
+        "range": "21-24",
+        "title": "Priests and holy days"
+      },
+      {
+        "range": "25-27",
+        "title": "Jubilee and vows"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-numbers": {
+    "sourceId": "1Kvg0OiWekm3W__Vy1kjntrvpf-RGv9K4",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-4",
+        "title": "A camp in order"
+      },
+      {
+        "range": "5-10",
+        "title": "Preparing to depart"
+      },
+      {
+        "range": "11-14",
+        "title": "Fear at the frontier"
+      },
+      {
+        "range": "15-19",
+        "title": "Rebellion and priesthood"
+      },
+      {
+        "range": "20-21",
+        "title": "Water and the serpent"
+      },
+      {
+        "range": "22-25",
+        "title": "Balaam and Moab"
+      },
+      {
+        "range": "26-30",
+        "title": "A new generation"
+      },
+      {
+        "range": "31-36",
+        "title": "A land to share"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-deuteronomy": {
+    "sourceId": "195bZ_o5jBgeQFmJF7bj1UkcBl54B4kal",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-4",
+        "title": "Remember the journey"
+      },
+      {
+        "range": "5-8",
+        "title": "Love the one Lord"
+      },
+      {
+        "range": "9-11",
+        "title": "Remember mercy"
+      },
+      {
+        "range": "12-16",
+        "title": "Worship and debt relief"
+      },
+      {
+        "range": "17-21",
+        "title": "Judges and rulers"
+      },
+      {
+        "range": "22-26",
+        "title": "Care for the vulnerable"
+      },
+      {
+        "range": "27-30",
+        "title": "Renew the covenant"
+      },
+      {
+        "range": "31-34",
+        "title": "Moses takes leave"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-joshua": {
+    "sourceId": "1h4UWM3FHSbUwvj9h3sdlVZUVQlxKedQm",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-5",
+        "title": "Crossing the Jordan"
+      },
+      {
+        "range": "6-8",
+        "title": "Jericho and Ai"
+      },
+      {
+        "range": "9-12",
+        "title": "Campaigns and kings"
+      },
+      {
+        "range": "13-17",
+        "title": "Portions of land"
+      },
+      {
+        "range": "18-21",
+        "title": "Refuge and inheritance"
+      },
+      {
+        "range": "22-24",
+        "title": "Choosing at Shechem"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-judges": {
+    "sourceId": "1SNzMxofpaOMr_lE5FHC5PSqgwCLQO0Us",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-3",
+        "title": "The recurring cycle"
+      },
+      {
+        "range": "4-5",
+        "title": "Deborah and Barak"
+      },
+      {
+        "range": "6-8",
+        "title": "Gideon’s victories and failures"
+      },
+      {
+        "range": "9-12",
+        "title": "Abimelech and Jephthah"
+      },
+      {
+        "range": "13-16",
+        "title": "Samson"
+      },
+      {
+        "range": "17-18",
+        "title": "A shrine taken by force"
+      },
+      {
+        "range": "19-21",
+        "title": "Violence and civil war"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-ruth": {
+    "sourceId": "1YZbP3WfBNWkiMxcVk6PFdFDp-Qb7QZqt",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1",
+        "title": "Ruth stays with Naomi"
+      },
+      {
+        "range": "2",
+        "title": "Gleaning with Boaz"
+      },
+      {
+        "range": "3",
+        "title": "A request at night"
+      },
+      {
+        "range": "4",
+        "title": "The gate and the cradle"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-1-samuel": {
+    "sourceId": "14gC1WAoqGQi7kTdVl_spqT3bqJ0Tssl8",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-3",
+        "title": "Hannah and Samuel"
+      },
+      {
+        "range": "4-7",
+        "title": "The ark and the nations"
+      },
+      {
+        "range": "8-12",
+        "title": "A king requested"
+      },
+      {
+        "range": "13-15",
+        "title": "Saul loses his way"
+      },
+      {
+        "range": "16-20",
+        "title": "David and Jonathan"
+      },
+      {
+        "range": "21-26",
+        "title": "Mercy toward Saul"
+      },
+      {
+        "range": "27-31",
+        "title": "The fall of Saul"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-2-samuel": {
+    "sourceId": "1V6Cm_FKDtLuZBd5gGnjQzUoOLLFO985d",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-5",
+        "title": "A kingdom united"
+      },
+      {
+        "range": "6-10",
+        "title": "The ark and a promise"
+      },
+      {
+        "range": "11-12",
+        "title": "David faces Nathan"
+      },
+      {
+        "range": "13-15",
+        "title": "A household divided"
+      },
+      {
+        "range": "16-20",
+        "title": "Absalom and the return"
+      },
+      {
+        "range": "21-24",
+        "title": "Songs and a final altar"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-1-kings": {
+    "sourceId": "1O5ib__QPCPGKxlSJkrwAu7s3hwMw8PUY",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-4",
+        "title": "Solomon asks for wisdom"
+      },
+      {
+        "range": "5-8",
+        "title": "Building and dedication"
+      },
+      {
+        "range": "9-11",
+        "title": "Glory and compromise"
+      },
+      {
+        "range": "12-14",
+        "title": "The kingdom divides"
+      },
+      {
+        "range": "15-16",
+        "title": "Rival dynasties"
+      },
+      {
+        "range": "17-19",
+        "title": "Elijah at Carmel and Horeb"
+      },
+      {
+        "range": "20-22",
+        "title": "A vineyard and a war"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-2-kings": {
+    "sourceId": "1gTgohjMOA2RjhFLktvZnVM1K8CxNQzoP",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-3",
+        "title": "Elijah’s mantle"
+      },
+      {
+        "range": "4-8",
+        "title": "Elisha and Naaman"
+      },
+      {
+        "range": "9-12",
+        "title": "Jehu and Joash"
+      },
+      {
+        "range": "13-17",
+        "title": "Samaria falls"
+      },
+      {
+        "range": "18-20",
+        "title": "Hezekiah under siege"
+      },
+      {
+        "range": "21-23",
+        "title": "Josiah hears the law"
+      },
+      {
+        "range": "24-25",
+        "title": "Jerusalem falls"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-1-chronicles": {
+    "sourceId": "1aTOrUasHhtvRg9x4J8B4NAVF1hdz7L3s",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-3",
+        "title": "Adam to David"
+      },
+      {
+        "range": "4-9",
+        "title": "Tribes and families"
+      },
+      {
+        "range": "10-12",
+        "title": "Saul and David"
+      },
+      {
+        "range": "13-16",
+        "title": "The ark comes home"
+      },
+      {
+        "range": "17-21",
+        "title": "Promise and failure"
+      },
+      {
+        "range": "22-26",
+        "title": "Temple service"
+      },
+      {
+        "range": "27-29",
+        "title": "Gifts for the next generation"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-2-chronicles": {
+    "sourceId": "1WBDW-I7cvjxhVNVDpmHWweFXmPDdhsE1",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-5",
+        "title": "Solomon builds"
+      },
+      {
+        "range": "6-9",
+        "title": "Prayer and dedication"
+      },
+      {
+        "range": "10-16",
+        "title": "The early kings of Judah"
+      },
+      {
+        "range": "17-23",
+        "title": "Jehoshaphat to Joash"
+      },
+      {
+        "range": "24-28",
+        "title": "Uneven reforms"
+      },
+      {
+        "range": "29-32",
+        "title": "Hezekiah restores worship"
+      },
+      {
+        "range": "33-36",
+        "title": "Josiah and exile"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-ezra": {
+    "sourceId": "1B76W2J6ZzTQSWbGRz-8iv3yaS99VD0Jo",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-2",
+        "title": "Permission and return"
+      },
+      {
+        "range": "3-4",
+        "title": "An altar and opposition"
+      },
+      {
+        "range": "5-6",
+        "title": "The temple finished"
+      },
+      {
+        "range": "7-8",
+        "title": "Ezra travels"
+      },
+      {
+        "range": "9-10",
+        "title": "A disputed boundary"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-nehemiah": {
+    "sourceId": "1VFqy6M6HE7tAenYEruP2Ih0GBsIr5YHv",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-2",
+        "title": "News and inspection"
+      },
+      {
+        "range": "3-4",
+        "title": "Families rebuild"
+      },
+      {
+        "range": "5-6",
+        "title": "Debt and opposition"
+      },
+      {
+        "range": "7-8",
+        "title": "The law read aloud"
+      },
+      {
+        "range": "9-10",
+        "title": "A people responds"
+      },
+      {
+        "range": "11-13",
+        "title": "Dedication and reform"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-tobit": {
+    "sourceId": "1TG1NXZ8Rb4PdCpOMs_8JNrtjSIvzRMfF",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-3",
+        "title": "Two households in distress"
+      },
+      {
+        "range": "4-5",
+        "title": "Advice and a companion"
+      },
+      {
+        "range": "6-8",
+        "title": "A journey and a marriage"
+      },
+      {
+        "range": "9-11",
+        "title": "Homecoming and healing"
+      },
+      {
+        "range": "12-14",
+        "title": "Raphael and thanksgiving"
+      }
+    ],
+    "editionNote": "Catholic editions of Tobit use different ancient forms of the story. Wording and verse numbers can vary."
+  },
+  "book-judith": {
+    "sourceId": "1s29cxCTQUcfY094fmIKfKrvdJYjaTsRn",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-3",
+        "title": "An empire threatens"
+      },
+      {
+        "range": "4-6",
+        "title": "Achior speaks"
+      },
+      {
+        "range": "7-8",
+        "title": "Bethulia loses hope"
+      },
+      {
+        "range": "9-10",
+        "title": "Judith prepares"
+      },
+      {
+        "range": "11-13",
+        "title": "In the enemy camp"
+      },
+      {
+        "range": "14-16",
+        "title": "Deliverance and song"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-esther": {
+    "sourceId": "1iAPibiSXCWLAc5BdaTgKwiISr6ZkjKS6",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-2",
+        "title": "A new queen"
+      },
+      {
+        "range": "3-4",
+        "title": "The decree and the choice"
+      },
+      {
+        "range": "5-7",
+        "title": "Two banquets"
+      },
+      {
+        "range": "8-10",
+        "title": "Reversal and Purim"
+      },
+      {
+        "range": "11-12",
+        "title": "Mordecai’s dream revisited"
+      },
+      {
+        "range": "13-14",
+        "title": "The edict and prayers"
+      },
+      {
+        "range": "15-16",
+        "title": "The audience and counterdecree"
+      }
+    ],
+    "editionNote": "Greek additions follow 10:3 in this edition. Other Catholic Bibles use letters A-F within the story."
+  },
+  "book-1-maccabees": {
+    "sourceId": "1twOdSF51KXHi_vuLiQkzXrnfaq0hi9uj",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-2",
+        "title": "Persecution and revolt"
+      },
+      {
+        "range": "3-4",
+        "title": "Judas restores the sanctuary"
+      },
+      {
+        "range": "5-6",
+        "title": "Wars and losses"
+      },
+      {
+        "range": "7-9",
+        "title": "Alliances and the death of Judas"
+      },
+      {
+        "range": "10-12",
+        "title": "Jonathan negotiates"
+      },
+      {
+        "range": "13-16",
+        "title": "Simon leads Judea"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-2-maccabees": {
+    "sourceId": "1mhJde8DA3vdmMzo6TX8O3am8OOZp_c1D",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-2",
+        "title": "Letters and preface"
+      },
+      {
+        "range": "3-4",
+        "title": "Conflict over the temple"
+      },
+      {
+        "range": "5-7",
+        "title": "Persecution and witnesses"
+      },
+      {
+        "range": "8-10",
+        "title": "Judas and the dedication"
+      },
+      {
+        "range": "11-12",
+        "title": "Prayer for the dead"
+      },
+      {
+        "range": "13-15",
+        "title": "The last campaigns"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-job": {
+    "sourceId": "1ca47SsDYxn-tAgI7hE6ns0AGiMCDdFR3",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-2",
+        "title": "Loss and silence"
+      },
+      {
+        "range": "3-7",
+        "title": "Job and Eliphaz"
+      },
+      {
+        "range": "8-14",
+        "title": "The first debate"
+      },
+      {
+        "range": "15-21",
+        "title": "A second exchange"
+      },
+      {
+        "range": "22-27",
+        "title": "Friends at an impasse"
+      },
+      {
+        "range": "28-31",
+        "title": "Wisdom and an oath"
+      },
+      {
+        "range": "32-37",
+        "title": "Elihu speaks"
+      },
+      {
+        "range": "38-42",
+        "title": "God answers and Job responds"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-psalms": {
+    "sourceId": "1HSDApU3D5CkbWWg3lThwFH286tca2KIG",
+    "rangeLabel": "Psalms",
+    "sessions": [
+      {
+        "range": "1-10",
+        "title": "Two paths and cries for justice"
+      },
+      {
+        "range": "11-21",
+        "title": "Trouble and trust"
+      },
+      {
+        "range": "22-30",
+        "title": "A shepherd and a refuge"
+      },
+      {
+        "range": "31-40",
+        "title": "Forgiveness and longing"
+      },
+      {
+        "range": "41-51",
+        "title": "Exile and contrition"
+      },
+      {
+        "range": "52-60",
+        "title": "Prayer under pressure"
+      },
+      {
+        "range": "61-71",
+        "title": "Hope for the king"
+      },
+      {
+        "range": "72-82",
+        "title": "Sanctuary and memory"
+      },
+      {
+        "range": "83-88",
+        "title": "A covenant questioned"
+      },
+      {
+        "range": "89-99",
+        "title": "Refuge and divine kingship"
+      },
+      {
+        "range": "100-105",
+        "title": "Creation and exodus"
+      },
+      {
+        "range": "106-117",
+        "title": "Pilgrim praise"
+      },
+      {
+        "range": "118",
+        "title": "A long love song to the law"
+      },
+      {
+        "range": "119-133",
+        "title": "Songs of ascent"
+      },
+      {
+        "range": "134-144",
+        "title": "Exile and thanksgiving"
+      },
+      {
+        "range": "145-150",
+        "title": "All creation praises"
+      }
+    ],
+    "editionNote": "Psalm 22 here is Psalm 23 in many editions. Pray Psalm 118 over several days if you wish."
+  },
+  "book-proverbs": {
+    "sourceId": "1E2OyTNEyf6py-hLdLzfKO5rN9cqXm9nP",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-4",
+        "title": "Parents teach a child"
+      },
+      {
+        "range": "5-9",
+        "title": "Two invitations"
+      },
+      {
+        "range": "10-14",
+        "title": "Speech and conduct"
+      },
+      {
+        "range": "15-19",
+        "title": "Friendship and work"
+      },
+      {
+        "range": "20-24",
+        "title": "Sayings of the wise"
+      },
+      {
+        "range": "25-29",
+        "title": "More sayings of Solomon"
+      },
+      {
+        "range": "30-31",
+        "title": "Agur and Lemuel"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-ecclesiastes": {
+    "sourceId": "1W0sIGSBnbZ4dXm83OnrqTcFnYlTSAWKw",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-2",
+        "title": "The royal experiment"
+      },
+      {
+        "range": "3-4",
+        "title": "Seasons and companionship"
+      },
+      {
+        "range": "5-6",
+        "title": "Wealth and restlessness"
+      },
+      {
+        "range": "7-8",
+        "title": "Limits of wisdom"
+      },
+      {
+        "range": "9-10",
+        "title": "Chance and skill"
+      },
+      {
+        "range": "11-12",
+        "title": "Youth and remembrance"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-song-of-songs": {
+    "sourceId": "1wnkUUbeFhk2CbOpiV7_tpFzVfy0MvMZY",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-2",
+        "title": "Invitation and spring"
+      },
+      {
+        "range": "3-4",
+        "title": "Searching and delight"
+      },
+      {
+        "range": "5-6",
+        "title": "Absence and reunion"
+      },
+      {
+        "range": "7-8",
+        "title": "A seal upon the heart"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-wisdom": {
+    "sourceId": "1DaH4NYWSwP-qOGm9uGTv3S9ZjNa-J0s7",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-2",
+        "title": "The reasoning of the unjust"
+      },
+      {
+        "range": "3-5",
+        "title": "The fate of the righteous"
+      },
+      {
+        "range": "6-9",
+        "title": "Solomon asks for wisdom"
+      },
+      {
+        "range": "10-12",
+        "title": "Mercy in the exodus"
+      },
+      {
+        "range": "13-15",
+        "title": "Idols and their makers"
+      },
+      {
+        "range": "16-19",
+        "title": "Creation aids deliverance"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-sirach": {
+    "sourceId": "12ZUE6uouovBCukLVeWV1vAfGCSYUVtHg",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-4",
+        "title": "Reverence and parents"
+      },
+      {
+        "range": "5-8",
+        "title": "Friendship and discipline"
+      },
+      {
+        "range": "9-13",
+        "title": "Pride and wealth"
+      },
+      {
+        "range": "14-18",
+        "title": "Freedom and mercy"
+      },
+      {
+        "range": "19-23",
+        "title": "The tongue and desire"
+      },
+      {
+        "range": "24-27",
+        "title": "Wisdom and trade"
+      },
+      {
+        "range": "28-32",
+        "title": "Forgiveness and meals"
+      },
+      {
+        "range": "33-38",
+        "title": "Worship and healing"
+      },
+      {
+        "range": "39-43",
+        "title": "Work and creation"
+      },
+      {
+        "range": "44-50",
+        "title": "Israel’s ancestors"
+      },
+      {
+        "range": "51",
+        "title": "A final prayer"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-isaiah": {
+    "sourceId": "1XIqj5eH1Ulf0oCTbKdOin5n_KtwEljSJ",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-5",
+        "title": "A vineyard and a city"
+      },
+      {
+        "range": "6-12",
+        "title": "Call and a promised child"
+      },
+      {
+        "range": "13-23",
+        "title": "Oracles to nations"
+      },
+      {
+        "range": "24-27",
+        "title": "Judgment and a feast"
+      },
+      {
+        "range": "28-35",
+        "title": "Alliances and hope"
+      },
+      {
+        "range": "36-39",
+        "title": "Hezekiah’s trials"
+      },
+      {
+        "range": "40-45",
+        "title": "Comfort for exiles"
+      },
+      {
+        "range": "46-49",
+        "title": "A servant’s calling"
+      },
+      {
+        "range": "50-55",
+        "title": "Suffering and invitation"
+      },
+      {
+        "range": "56-60",
+        "title": "Fasting and light"
+      },
+      {
+        "range": "61-66",
+        "title": "A new creation"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-jeremiah": {
+    "sourceId": "11-cz9SHsa3vyVkKKuUoYE5MpfZEtw-XO",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-6",
+        "title": "Call and warning"
+      },
+      {
+        "range": "7-12",
+        "title": "The temple sermon"
+      },
+      {
+        "range": "13-20",
+        "title": "Signs and protests"
+      },
+      {
+        "range": "21-25",
+        "title": "Kings and shepherds"
+      },
+      {
+        "range": "26-29",
+        "title": "Letters to exiles"
+      },
+      {
+        "range": "30-33",
+        "title": "A new covenant"
+      },
+      {
+        "range": "34-39",
+        "title": "Scroll and siege"
+      },
+      {
+        "range": "40-45",
+        "title": "After the fall"
+      },
+      {
+        "range": "46-52",
+        "title": "Nations and a final record"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-lamentations": {
+    "sourceId": "1H2rGugXf3ihrkid-McLg7FqTxNqjmWIv",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1",
+        "title": "The city sits alone"
+      },
+      {
+        "range": "2",
+        "title": "The day of destruction"
+      },
+      {
+        "range": "3",
+        "title": "Remembering mercy"
+      },
+      {
+        "range": "4",
+        "title": "Children in the ruined city"
+      },
+      {
+        "range": "5",
+        "title": "A community pleads"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-baruch": {
+    "sourceId": "1scgO44dvH1ZEPDNg-LW88XiVfXjC68Pt",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1",
+        "title": "A letter and confession"
+      },
+      {
+        "range": "2",
+        "title": "A plea for mercy"
+      },
+      {
+        "range": "3",
+        "title": "The search for wisdom"
+      },
+      {
+        "range": "4",
+        "title": "Jerusalem speaks"
+      },
+      {
+        "range": "5",
+        "title": "Garments of joy"
+      },
+      {
+        "range": "6",
+        "title": "The Letter of Jeremiah"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-ezekiel": {
+    "sourceId": "1vQevhdBOgI22_Ug59BFUmBVsrlpdOMUc",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-5",
+        "title": "A prophet on watch"
+      },
+      {
+        "range": "6-11",
+        "title": "Glory departs"
+      },
+      {
+        "range": "12-17",
+        "title": "Signs and riddles"
+      },
+      {
+        "range": "18-24",
+        "title": "Responsibility and loss"
+      },
+      {
+        "range": "25-32",
+        "title": "Oracles to nations"
+      },
+      {
+        "range": "33-37",
+        "title": "Shepherd and dry bones"
+      },
+      {
+        "range": "38-39",
+        "title": "Gog defeated"
+      },
+      {
+        "range": "40-44",
+        "title": "Glory returns"
+      },
+      {
+        "range": "45-48",
+        "title": "River and city"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-daniel": {
+    "sourceId": "199vcBAvexIQXvZhhXC6z-ZKhb2RAmkGX",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-2",
+        "title": "Food and a royal dream"
+      },
+      {
+        "range": "3",
+        "title": "Fire and praise"
+      },
+      {
+        "range": "4-5",
+        "title": "Two humbled kings"
+      },
+      {
+        "range": "6",
+        "title": "The lions’ den"
+      },
+      {
+        "range": "7-8",
+        "title": "Beasts and dominion"
+      },
+      {
+        "range": "9-12",
+        "title": "Prayer and resurrection"
+      },
+      {
+        "range": "13",
+        "title": "Susanna’s trial"
+      },
+      {
+        "range": "14",
+        "title": "Bel and the dragon"
+      }
+    ],
+    "editionNote": "This plan includes the Greek portions of chapter 3 and both stories in chapters 13 and 14."
+  },
+  "book-hosea": {
+    "sourceId": "17WE1YnA0V8DUQIifDfHkmhVXuoKHb7av",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-3",
+        "title": "Marriage and symbolic names"
+      },
+      {
+        "range": "4-6",
+        "title": "A charge against Israel"
+      },
+      {
+        "range": "7-10",
+        "title": "Alliances and false worship"
+      },
+      {
+        "range": "11",
+        "title": "A parent remembers"
+      },
+      {
+        "range": "12-14",
+        "title": "A call to return"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-joel": {
+    "sourceId": "1R0IbOVGuGE6pidzv4d7ceu8FSkfiWclm",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1",
+        "title": "Fields stripped bare"
+      },
+      {
+        "range": "2",
+        "title": "Return and the Spirit"
+      },
+      {
+        "range": "3",
+        "title": "Nations and restoration"
+      }
+    ],
+    "editionNote": "Joel has three chapters here. In the NABRE, 2:28-32 becomes chapter 3 and the last chapter is 4."
+  },
+  "book-amos": {
+    "sourceId": "1cMfTquZoT13iivD95905hhAGXWC5ljZf",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-2",
+        "title": "Nations and Israel"
+      },
+      {
+        "range": "3-4",
+        "title": "Privilege and accountability"
+      },
+      {
+        "range": "5-6",
+        "title": "Songs and injustice"
+      },
+      {
+        "range": "7-8",
+        "title": "A plumb line and a basket"
+      },
+      {
+        "range": "9",
+        "title": "A fallen shelter raised"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-obadiah": {
+    "sourceId": "1Hsdh7cVM2Asn398cqzhcdnUyXPB0ltqo",
+    "rangeLabel": "Verses",
+    "sessions": [
+      {
+        "range": "1-4",
+        "title": "Pride in the heights"
+      },
+      {
+        "range": "5-9",
+        "title": "Allies fail"
+      },
+      {
+        "range": "10-14",
+        "title": "Watching a brother fall"
+      },
+      {
+        "range": "15-18",
+        "title": "The day draws near"
+      },
+      {
+        "range": "19-21",
+        "title": "A kingdom restored"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-jonah": {
+    "sourceId": "1SUHS-4aYYV-V9YEbiIEWz4paUQlvjOj4",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1",
+        "title": "Flight and storm"
+      },
+      {
+        "range": "2",
+        "title": "Prayer from the depths"
+      },
+      {
+        "range": "3",
+        "title": "Nineveh responds"
+      },
+      {
+        "range": "4",
+        "title": "A plant and a question"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-micah": {
+    "sourceId": "1eLqQevCXW4QDd2olYTjkMrgJn9BWP48H",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-2",
+        "title": "Fields taken by force"
+      },
+      {
+        "range": "3",
+        "title": "Corrupt leaders"
+      },
+      {
+        "range": "4-5",
+        "title": "Peace and a ruler"
+      },
+      {
+        "range": "6",
+        "title": "The covenant case"
+      },
+      {
+        "range": "7",
+        "title": "Hope and pardon"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-nahum": {
+    "sourceId": "1cUW_c1_elPQFHywMi_pRA6tzsWwknSHJ",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1",
+        "title": "Refuge and judgment"
+      },
+      {
+        "range": "2",
+        "title": "The city breached"
+      },
+      {
+        "range": "3",
+        "title": "A reckoning for violence"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-habakkuk": {
+    "sourceId": "1XzeYdSB81TIR_k8s9GIDGewnRs0EP1ML",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1",
+        "title": "Two complaints"
+      },
+      {
+        "range": "2",
+        "title": "Watchtower and woes"
+      },
+      {
+        "range": "3",
+        "title": "A song without a harvest"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-zephaniah": {
+    "sourceId": "1OyoTbxZ2atSiA7sfpnRujUc5tzYVmhB5",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1",
+        "title": "A day of alarm"
+      },
+      {
+        "range": "2",
+        "title": "Seek humility"
+      },
+      {
+        "range": "3",
+        "title": "A remnant rejoices"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-haggai": {
+    "sourceId": "1I-lTC2vyA9l8DWhklUE_Jm8Q2h1W271M",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1",
+        "title": "Homes and a neglected temple"
+      },
+      {
+        "range": "2",
+        "title": "Courage for the builders"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-zechariah": {
+    "sourceId": "1HbQr-DoFNL3tKlBI4LYaYKUw_5uiECf-",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-2",
+        "title": "Riders and a measuring line"
+      },
+      {
+        "range": "3-4",
+        "title": "Garments and a lampstand"
+      },
+      {
+        "range": "5-6",
+        "title": "Scroll and chariots"
+      },
+      {
+        "range": "7-8",
+        "title": "Fasting and a city renewed"
+      },
+      {
+        "range": "9-11",
+        "title": "King and shepherds"
+      },
+      {
+        "range": "12-14",
+        "title": "Mourning and the nations"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-malachi": {
+    "sourceId": "1FQGrjsQNqKBJZGVcHybf1EJypJSvLpBZ",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1",
+        "title": "Offerings and honor"
+      },
+      {
+        "range": "2",
+        "title": "Priests and promises"
+      },
+      {
+        "range": "3",
+        "title": "Refining and return"
+      },
+      {
+        "range": "4",
+        "title": "Elijah and reconciliation"
+      }
+    ],
+    "editionNote": "Chapter 4 here corresponds to the final verses of chapter 3 in the NABRE."
+  },
+  "book-matthew": {
+    "sourceId": "1fHfxxBmZ04v__ooXYuRQPrdHfhBFpcX8",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-2",
+        "title": "A family and a threatened child"
+      },
+      {
+        "range": "3-4",
+        "title": "Baptism and testing"
+      },
+      {
+        "range": "5-7",
+        "title": "Sermon on the Mount"
+      },
+      {
+        "range": "8-10",
+        "title": "Healings and mission"
+      },
+      {
+        "range": "11-13",
+        "title": "Opposition and parables"
+      },
+      {
+        "range": "14-17",
+        "title": "Bread and recognition"
+      },
+      {
+        "range": "18-20",
+        "title": "Life in community"
+      },
+      {
+        "range": "21-23",
+        "title": "Jerusalem and the temple"
+      },
+      {
+        "range": "24-25",
+        "title": "Waiting and judgment"
+      },
+      {
+        "range": "26-28",
+        "title": "Cross and commission"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-mark": {
+    "sourceId": "1vJXhQPRQzQQBJW9P6-3qzap3t8brXAH2",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-2",
+        "title": "Good news breaks in"
+      },
+      {
+        "range": "3-4",
+        "title": "Crowds and parables"
+      },
+      {
+        "range": "5-6",
+        "title": "Storms and bread"
+      },
+      {
+        "range": "7-8",
+        "title": "Sight and recognition"
+      },
+      {
+        "range": "9-10",
+        "title": "The road of service"
+      },
+      {
+        "range": "11-13",
+        "title": "Jerusalem and watchfulness"
+      },
+      {
+        "range": "14-15",
+        "title": "Trial and cross"
+      },
+      {
+        "range": "16",
+        "title": "Empty tomb and mission"
+      }
+    ],
+    "editionNote": "Read 16:1-8 first. The longer ending in verses 9-20 is absent from some early manuscripts."
+  },
+  "book-luke": {
+    "sourceId": "1pdYZDhHdMCKiIO87U7JdK0EroK-hs6ZS",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-2",
+        "title": "Songs and births"
+      },
+      {
+        "range": "3-4",
+        "title": "Baptism and Nazareth"
+      },
+      {
+        "range": "5-6",
+        "title": "Call and blessings"
+      },
+      {
+        "range": "7-9",
+        "title": "Miracles and a turning point"
+      },
+      {
+        "range": "10-12",
+        "title": "Neighbors and prayer"
+      },
+      {
+        "range": "13-15",
+        "title": "Tables and lost things"
+      },
+      {
+        "range": "16-19",
+        "title": "Mercy on the road"
+      },
+      {
+        "range": "20-21",
+        "title": "Jerusalem"
+      },
+      {
+        "range": "22-24",
+        "title": "Passion and Emmaus"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-john": {
+    "sourceId": "148BE7p-F2hRQb7sI9TaCgLkmDHT-TgLl",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-2",
+        "title": "The Word and the wedding"
+      },
+      {
+        "range": "3-4",
+        "title": "Night and a well"
+      },
+      {
+        "range": "5-6",
+        "title": "Healing and living bread"
+      },
+      {
+        "range": "7-8",
+        "title": "Water and light"
+      },
+      {
+        "range": "9-10",
+        "title": "Sight and the shepherd"
+      },
+      {
+        "range": "11-12",
+        "title": "Lazarus and the hour"
+      },
+      {
+        "range": "13-14",
+        "title": "Feet washed and hearts troubled"
+      },
+      {
+        "range": "15-17",
+        "title": "Vine and prayer"
+      },
+      {
+        "range": "18-19",
+        "title": "Arrest and cross"
+      },
+      {
+        "range": "20-21",
+        "title": "Garden and shore"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-acts": {
+    "sourceId": "1QfRQV-3y8P5SssKS14KrgOklTFb09SS-",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-2",
+        "title": "Ascension and Pentecost"
+      },
+      {
+        "range": "3-5",
+        "title": "A community takes shape"
+      },
+      {
+        "range": "6-8",
+        "title": "Stephen and Samaria"
+      },
+      {
+        "range": "9-11",
+        "title": "Saul and Cornelius"
+      },
+      {
+        "range": "12-14",
+        "title": "A mission from Antioch"
+      },
+      {
+        "range": "15",
+        "title": "A council in Jerusalem"
+      },
+      {
+        "range": "16-18",
+        "title": "Macedonia and Greece"
+      },
+      {
+        "range": "19-21",
+        "title": "Ephesus to Jerusalem"
+      },
+      {
+        "range": "22-26",
+        "title": "Paul on trial"
+      },
+      {
+        "range": "27-28",
+        "title": "Shipwreck and Rome"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-romans": {
+    "sourceId": "1BLgLX0scuMWlYJ4-D2tZd5aLjJvBMNAz",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1",
+        "title": "Good news for all"
+      },
+      {
+        "range": "2",
+        "title": "Judgment and conscience"
+      },
+      {
+        "range": "3",
+        "title": "Justification"
+      },
+      {
+        "range": "4",
+        "title": "Abraham’s faith"
+      },
+      {
+        "range": "5",
+        "title": "Adam and Christ"
+      },
+      {
+        "range": "6",
+        "title": "Baptism"
+      },
+      {
+        "range": "7",
+        "title": "The divided will"
+      },
+      {
+        "range": "8",
+        "title": "Life in the Spirit"
+      },
+      {
+        "range": "9",
+        "title": "Promise and election"
+      },
+      {
+        "range": "10",
+        "title": "Hearing the Gospel"
+      },
+      {
+        "range": "11",
+        "title": "Israel and the nations"
+      },
+      {
+        "range": "12",
+        "title": "The renewed mind"
+      },
+      {
+        "range": "13",
+        "title": "Love fulfills the law"
+      },
+      {
+        "range": "14",
+        "title": "A sensitive conscience"
+      },
+      {
+        "range": "15",
+        "title": "Welcome and mission"
+      },
+      {
+        "range": "16",
+        "title": "Coworkers in Rome"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-1-corinthians": {
+    "sourceId": "1BgZSriUYXWhFnmw7Ii9Ibn_133so1qAk",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-4",
+        "title": "Rival teachers and the cross"
+      },
+      {
+        "range": "5-6",
+        "title": "Bodies and disputes"
+      },
+      {
+        "range": "7",
+        "title": "Marriage and vocation"
+      },
+      {
+        "range": "8-10",
+        "title": "Food and conscience"
+      },
+      {
+        "range": "11",
+        "title": "The Lord’s Supper"
+      },
+      {
+        "range": "12-14",
+        "title": "Gifts ordered by love"
+      },
+      {
+        "range": "15",
+        "title": "Bodily resurrection"
+      },
+      {
+        "range": "16",
+        "title": "Collection and greetings"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-2-corinthians": {
+    "sourceId": "1NdOCsWx2GEv-p3TNrZyzXVy743K6Ce_r",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-2",
+        "title": "Comfort after conflict"
+      },
+      {
+        "range": "3-4",
+        "title": "Letters and clay vessels"
+      },
+      {
+        "range": "5",
+        "title": "Reconciliation"
+      },
+      {
+        "range": "6-7",
+        "title": "A difficult reunion"
+      },
+      {
+        "range": "8-9",
+        "title": "A generous collection"
+      },
+      {
+        "range": "10-11",
+        "title": "Contested authority"
+      },
+      {
+        "range": "12-13",
+        "title": "Weakness and grace"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-galatians": {
+    "sourceId": "18Lxx3qynFpRyMDycG7LwH6P4YI_QiwGs",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1",
+        "title": "A contested Gospel"
+      },
+      {
+        "range": "2",
+        "title": "A table divided"
+      },
+      {
+        "range": "3",
+        "title": "Abraham and faith"
+      },
+      {
+        "range": "4",
+        "title": "Children and heirs"
+      },
+      {
+        "range": "5",
+        "title": "Fruit of the Spirit"
+      },
+      {
+        "range": "6",
+        "title": "Carrying burdens"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-ephesians": {
+    "sourceId": "1DlFTEVdz1V2KVncIUOH_nSvynS7e4L2K",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1",
+        "title": "Blessing and inheritance"
+      },
+      {
+        "range": "2",
+        "title": "Peace across divisions"
+      },
+      {
+        "range": "3",
+        "title": "A prayer for fullness"
+      },
+      {
+        "range": "4",
+        "title": "Unity and gifts"
+      },
+      {
+        "range": "5",
+        "title": "Walking in love"
+      },
+      {
+        "range": "6",
+        "title": "The armor of God"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-philippians": {
+    "sourceId": "1gms3zLn2uComSnPnSZpSf0g1Xu3RI7HH",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1",
+        "title": "Partnership in chains"
+      },
+      {
+        "range": "2",
+        "title": "Christ and his servants"
+      },
+      {
+        "range": "3",
+        "title": "Pressing toward the goal"
+      },
+      {
+        "range": "4",
+        "title": "Peace and a gift"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-colossians": {
+    "sourceId": "1t4qcgKLqHOelQF7rRVDSIB7ZWV4vaxHn",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1",
+        "title": "Creation and reconciliation"
+      },
+      {
+        "range": "2",
+        "title": "Rooted in Christ"
+      },
+      {
+        "range": "3",
+        "title": "Putting on compassion"
+      },
+      {
+        "range": "4",
+        "title": "Prayer and coworkers"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-1-thessalonians": {
+    "sourceId": "1gGQTMvcHLNt6eUWNrMrgR7ymQZF_t3yW",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1",
+        "title": "Faith becomes known"
+      },
+      {
+        "range": "2",
+        "title": "A parent’s tenderness"
+      },
+      {
+        "range": "3",
+        "title": "Timothy’s report"
+      },
+      {
+        "range": "4",
+        "title": "Hope for the dead"
+      },
+      {
+        "range": "5",
+        "title": "Wakefulness and prayer"
+      }
+    ],
+    "editionNote": "In the Douay-Rheims, 4:12-17 corresponds to 4:13-18 in many modern editions."
+  },
+  "book-2-thessalonians": {
+    "sourceId": "1KnnjlTwD3PPybOsiyboazkIBzf7oGleA",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1",
+        "title": "Endurance under pressure"
+      },
+      {
+        "range": "2",
+        "title": "A disturbing report"
+      },
+      {
+        "range": "3",
+        "title": "Work and peace"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-1-timothy": {
+    "sourceId": "1BlgkGnoEsGj7QvnHdvykxi0c2aFlaRlK",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1",
+        "title": "The aim of instruction"
+      },
+      {
+        "range": "2",
+        "title": "Prayer for all"
+      },
+      {
+        "range": "3",
+        "title": "Overseers and deacons"
+      },
+      {
+        "range": "4",
+        "title": "Teaching by example"
+      },
+      {
+        "range": "5",
+        "title": "Widows and elders"
+      },
+      {
+        "range": "6",
+        "title": "Wealth and contentment"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-2-timothy": {
+    "sourceId": "13RZZ0jciBXbPe3gUTYDKxBTkC9smvOFL",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1",
+        "title": "Rekindle the gift"
+      },
+      {
+        "range": "2",
+        "title": "Teach reliable people"
+      },
+      {
+        "range": "3",
+        "title": "Hold to the Scriptures"
+      },
+      {
+        "range": "4",
+        "title": "A final charge"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-titus": {
+    "sourceId": "1uAw4cMUHfVlQnlHejoHCBYIl_XQnacE2",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1",
+        "title": "Appointing elders"
+      },
+      {
+        "range": "2",
+        "title": "Grace as teacher"
+      },
+      {
+        "range": "3",
+        "title": "Mercy and good works"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-philemon": {
+    "sourceId": "1a38Bmlfi3op8jySuUFDjo2SDs05eT4eO",
+    "rangeLabel": "Verses",
+    "sessions": [
+      {
+        "range": "1-7",
+        "title": "A household greeted"
+      },
+      {
+        "range": "8-12",
+        "title": "An appeal for Onesimus"
+      },
+      {
+        "range": "13-17",
+        "title": "Receive him as family"
+      },
+      {
+        "range": "18-21",
+        "title": "A debt offered"
+      },
+      {
+        "range": "22-25",
+        "title": "A visit hoped for"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-hebrews": {
+    "sourceId": "1rpt8NDP_Thg8fbdiFJUgc0eezhSOOiXw",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-2",
+        "title": "The Son shares our humanity"
+      },
+      {
+        "range": "3-4",
+        "title": "A promised rest"
+      },
+      {
+        "range": "5-6",
+        "title": "Priesthood and patience"
+      },
+      {
+        "range": "7-8",
+        "title": "A better covenant"
+      },
+      {
+        "range": "9-10",
+        "title": "A single offering"
+      },
+      {
+        "range": "11",
+        "title": "Witnesses of faith"
+      },
+      {
+        "range": "12-13",
+        "title": "Endurance and hospitality"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-james": {
+    "sourceId": "1KMZcsm3dnlY1jS2qG6e-V1jnZ8ukYnBW",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1",
+        "title": "Listening and doing"
+      },
+      {
+        "range": "2",
+        "title": "Partiality and faith"
+      },
+      {
+        "range": "3",
+        "title": "Speech and wisdom"
+      },
+      {
+        "range": "4",
+        "title": "Rivalry and plans"
+      },
+      {
+        "range": "5",
+        "title": "Wages and prayer"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-1-peter": {
+    "sourceId": "1etrxfbmEXGKN40pItbZqdkAOvLvvEpsW",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1",
+        "title": "Hope and holiness"
+      },
+      {
+        "range": "2",
+        "title": "A spiritual house"
+      },
+      {
+        "range": "3",
+        "title": "A gentle defense"
+      },
+      {
+        "range": "4",
+        "title": "Gifts in service"
+      },
+      {
+        "range": "5",
+        "title": "Shepherds and humility"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-2-peter": {
+    "sourceId": "17MKu9u3BYPJZ6sl02lg3DiXL-TMBQNmv",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1",
+        "title": "Virtue and testimony"
+      },
+      {
+        "range": "2",
+        "title": "Exploitative teachers"
+      },
+      {
+        "range": "3",
+        "title": "Patience and promise"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-1-john": {
+    "sourceId": "1F6L_uDFQKWseCriOxWp8AJFNPUAmqAxr",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1",
+        "title": "Light and confession"
+      },
+      {
+        "range": "2",
+        "title": "Walking as Jesus walked"
+      },
+      {
+        "range": "3",
+        "title": "Children of God"
+      },
+      {
+        "range": "4",
+        "title": "Discernment and love"
+      },
+      {
+        "range": "5",
+        "title": "Confidence in prayer"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-2-john": {
+    "sourceId": "1osxx6o_lNQw0OQU_KpJ4yeNqM7qCNMwE",
+    "rangeLabel": "Verses",
+    "sessions": [
+      {
+        "range": "1-3",
+        "title": "Greeting in truth"
+      },
+      {
+        "range": "4-6",
+        "title": "Walking in love"
+      },
+      {
+        "range": "7-9",
+        "title": "Testing a teaching"
+      },
+      {
+        "range": "10-11",
+        "title": "Hospitality and responsibility"
+      },
+      {
+        "range": "12-13",
+        "title": "Hope of meeting"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-3-john": {
+    "sourceId": "1taSsTeF8uWcb626KFMuehy1Co0Oh4RLQ",
+    "rangeLabel": "Verses",
+    "sessions": [
+      {
+        "range": "1-4",
+        "title": "Joy at good news"
+      },
+      {
+        "range": "5-8",
+        "title": "Help for travelers"
+      },
+      {
+        "range": "9-10",
+        "title": "Diotrephes refuses visitors"
+      },
+      {
+        "range": "11-12",
+        "title": "A good witness"
+      },
+      {
+        "range": "13-14",
+        "title": "A personal farewell"
+      }
+    ],
+    "editionNote": "This edition combines the closing greetings in verse 14. Other editions end at verse 15."
+  },
+  "book-jude": {
+    "sourceId": "1a5r1doBXegO9sfX1VHWpyLH6ErJuhmmC",
+    "rangeLabel": "Verses",
+    "sessions": [
+      {
+        "range": "1-4",
+        "title": "The faith entrusted"
+      },
+      {
+        "range": "5-10",
+        "title": "Examples from tradition"
+      },
+      {
+        "range": "11-16",
+        "title": "Images of corruption"
+      },
+      {
+        "range": "17-23",
+        "title": "Prayer and mercy"
+      },
+      {
+        "range": "24-25",
+        "title": "Praise of God"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  },
+  "book-revelation": {
+    "sourceId": "1RzlIdWPRwugMW1AfLj7hXKzz98EIspjr",
+    "rangeLabel": "Chapters",
+    "sessions": [
+      {
+        "range": "1-3",
+        "title": "Seven churches"
+      },
+      {
+        "range": "4-5",
+        "title": "Throne and Lamb"
+      },
+      {
+        "range": "6-7",
+        "title": "Seals and a multitude"
+      },
+      {
+        "range": "8-11",
+        "title": "Trumpets and witnesses"
+      },
+      {
+        "range": "12-14",
+        "title": "Woman and beasts"
+      },
+      {
+        "range": "15-16",
+        "title": "Bowls of judgment"
+      },
+      {
+        "range": "17-18",
+        "title": "Babylon falls"
+      },
+      {
+        "range": "19-20",
+        "title": "Victory and judgment"
+      },
+      {
+        "range": "21-22",
+        "title": "City and river of life"
+      }
+    ],
+    "editionNote": "This plan follows Douay-Rheims numbering. Other Catholic translations may divide a passage differently."
+  }
+}
